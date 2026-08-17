@@ -32,29 +32,29 @@
         "view_code": "Code",
         "view_live": "Demo",
         "items": {
+            "deportesjr": {
+                "title": "Deportes Jr",
+                "description": "Sports betting platform with digital wallets, real-time WebSocket updates, and a responsive React interface for live odds and user transactions."
+            },
+            "camintachira": {
+                "title": "Camintachira",
+                "description": "Institutional website with a custom CMS, AWS S3 media storage, and a modern Astro + React frontend for content management and brand presentation."
+            },
             "cinemagamer": {
                 "title": "Cinema Gamer",
-                "description": "E-commerce for video games with a modern and immersive visual experience, featuring a responsive interface and clear product presentation."
+                "description": "E-commerce for video games with a custom CMS, modern UI/UX, and a responsive React interface with clear product presentation."
             },
-            "landing-spabella": {
-                "title": "Spabella",
-                "description": "Conversion-focused landing page with clear structure, polished visuals, and a strong emphasis on professional brand presentation."
-            },
-            "sistema-ventas": {
-                "title": "Sales & Administration System",
-                "description": "Multi-user and multi-currency management system for customers, inventory, and sales with authentication and database. Graphic and logical reporting."
+            "deliciouscomandas": {
+                "title": "Delicious Comandas",
+                "description": "Admin dashboard for restaurant orders and inventory, built with React and TanStack, featuring WhatsApp sales integration."
             },
             "sistema-medico": {
                 "title": "Medical System for Dr. Valentina Benavides",
                 "description": "Multi-site and multi-user management system for patients, procedures, and appointments, featuring photographic control stored in R2, authentication, and SQLite database."
             },
-            "landing-savi": {
-                "title": "Administrative & Sales System Landing Page",
-                "description": "Modern and engaging landing page for the sales and administrative system, featuring advanced animations, responsive design, and SEO optimization."
-            },
-            "sneak-shoes": {
-                "title": "Sneak Shoes - Online Store",
-                "description": "Online store for a local shoe retailer, featuring a product catalog, shopping cart, and sales system through WhatsApp."
+            "joselinaremax": {
+                "title": "Joselina Parra RE/MAX",
+                "description": "Real estate landing page with GSAP animations, SEO optimization, and a polished Astro frontend focused on professional brand presentation."
             }
         }
     },

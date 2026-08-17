@@ -12,29 +12,29 @@
         "view_code": "Código",
         "view_live": "Demo",
         "items": {
+            "deportesjr": {
+                "title": "Winning Bets Sport",
+                "description": "Plataforma de apuestas deportivas con wallets digitales, actualizaciones en tiempo real por WebSocket e interfaz React responsiva para cuotas en vivo y transacciones."
+            },
+            "camintachira": {
+                "title": "CAMIN Táchira",
+                "description": "Sitio institucional con CMS personalizado, almacenamiento de medios en AWS S3 y frontend moderno en Astro + React para gestión de contenido y presentación de marca."
+            },
             "cinemagamer": {
                 "title": "Cinema Gamer",
-                "description": "E-commerce de videojuegos con experiencia visual moderna e inmersiva, con interfaz responsiva y presentación clara del producto."
+                "description": "E-commerce de videojuegos con CMS personalizado, UI/UX moderna e interfaz React responsiva con presentación clara del producto."
             },
-            "landing-spabella": {
-                "title": "Spabella",
-                "description": "Landing page orientada a conversión, con estructura clara, diseño atractivo y foco en presentar la marca de forma profesional."
-            },
-            "sistema-ventas": {
-                "title": "Sistema de Administración y Ventas",
-                "description": "Sistema de gestión multiusuario y multimoneda de clientes, inventario y ventas con autenticación y base de datos. Reportes gráficos y lógicos."
+            "deliciouscomandas": {
+                "title": "Delicious Burgers SC",
+                "description": "Panel de administración para pedidos e inventario de restaurante, construido con React y TanStack, con integración de ventas por WhatsApp."
             },
             "sistema-medico": {
-                "title": "Sistema Médico para la Dra. Valentina Benavides",
+                "title": "Dra. Valentina Benavides",
                 "description": "Sistema de gestión multisede y multiusuario para pacientes, procedimientos y citas, con control fotográfico almacenado en R2, autenticación y base de datos SQLite."
             },
-            "landing-savi": {
-                "title": "Landing Page del Sistema Administrativo y de Ventas",
-                "description": "Página de aterrizaje moderna y atractiva para el sistema administrativo y de ventas, con animaciones, diseño responsivo y optimización SEO."
-            },
-            "sneak-shoes": {
-                "title": "Sneak Shoes - Tienda Online",
-                "description": "Tienda online para un minorista de calzado local, con catálogo de productos, carrito de compras y sistema de ventas a través de WhatsApp."
+            "joselinaremax": {
+                "title": "Joselina Parra RE/MAX",
+                "description": "Landing inmobiliaria con animaciones GSAP, optimización SEO y frontend en Astro enfocado en presentar la marca de forma profesional."
             }
         }
     },

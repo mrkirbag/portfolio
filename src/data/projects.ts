@@ -8,45 +8,45 @@ export interface Project {
 
 export const projectsData: Project[] = [
     {
+        id: "deportesjr",
+        image: "/assets/projects/deportesjr.png",
+        technologies: ["TypeScript", "Wallets", "WS Realtime", "React"],
+        github: "https://github.com/mrkirbag/",
+        link: "https://winningbetssport.com/login"
+    },
+    {
+        id: "camintachira",
+        image: "/assets/projects/camintachira.png",
+        technologies: ["CMS", "AWS3", "Astro", "React"],
+        github: "https://github.com/mrkirbag/",
+        link: "https://camintachira.com"
+    },
+    {
         id: "cinemagamer",
         image: "/assets/projects/cinemagamer.png",
         technologies: ["CMS", "Node.js", "UI/UX", "React"],
-        github: "https://github.com/mrkirbag/cinema-gamer",
+        github: "https://github.com/mrkirbag/",
         link: "https://cinemagamer.com"
     },
     {
-        id: "landing-spabella",
-        image: "/assets/projects/landing-spabella.png",
-        technologies: ["Astro", "Landing Page", "SEO"],
-        github: "https://github.com/mrkirbag/spabella-spa",
-        link: "https://spabellastetic.com"
-    },
-    {
-        id: "sistema-ventas",
-        image: "/assets/projects/sistema-ventas.png",
-        technologies: ["Astro", "Node.js", "Auth", "SQLite", "Chart.js"],
-        github: "https://github.com/mrkirbag/sistema-ventas-demo",
-        link: "https://fk-sistemaventas-demo.netlify.app/login"
+        id: "deliciouscomandas",
+        image: "/assets/projects/deliciouscomandas.png",
+        technologies: ["AdminDashboard", "TanStack", "React", "WhatsApp Sales"],
+        github: "https://github.com/mrkirbag/",
+        link: "https://delicious-burgerssc.netlify.app/login"
     },
     {
         id: "sistema-medico",
         image: "/assets/projects/sistema-medico.png",
-        technologies: ["Astro", "Node.js", "Auth", "Cloudfare R2", "SQLite"],
-        github: "https://github.com/mrkirbag/dra-valentina-benavides",
+        technologies: ["Astro", "TypeScript", "R2", "SQLite"],
+        github: "https://github.com/mrkirbag/",
         link: "https://dra-valentina-benavides.netlify.app/login"
     },
     {
-        id: "landing-savi",
-        image: "/assets/projects/landing-savi.png",
-        technologies: ["Astro", "Node.js", "Tailwind", "ChatGPT", "Resend"],
-        github: "https://github.com/mrkirbag/landing-sistemaadm",
-        link: "https://fadikirbag-savi.netlify.app/"
-    },
-    {
-        id: "sneak-shoes",
-        image: "/assets/projects/sneak-shoes.png",
-        technologies: ["Astro", "Shopping Cart", "React", "Tailwind", "WhatsApp Sales"],
-        github: "https://github.com/mrkirbag/sneak-shoes-ecommerce",
-        link: "https://sneakshoes-venezuela.netlify.app/"
+        id: "joselinaremax",
+        image: "/assets/projects/joselinaremax.png",
+        technologies: ["Astro", "Gsap", "SEO"],
+        github: "https://github.com/mrkirbag/",
+        link: "https://joselinaparraremax.com/"
     }
 ];
