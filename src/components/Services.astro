@@ -1,53 +1,176 @@
 ---
 import '@/assets/services.css';
+import es from '@/i18n/es.json';
 
-const services = [
-  {
-    title: 'Desarrollo Web',
-    desc: 'Creación de sitios web modernos, responsivos y optimizados para SEO, utilizando tecnologías como React y Astro.',
-  },
-  {
-    title: 'Diseño UI/UX',
-    desc: 'Diseño de interfaces atractivas y experiencias de usuario intuitivas.',
-  },
-  {
-    title: 'Sistemas de Gestión de Contenidos',
-    desc: 'Implementación de paneles personalizado para facilitar la gestión de contenido y mejorar la escalabilidad.',
-  }
-];
+const t = es.services;
 ---
-
 
 <section id="services-section">
   <div class="profile-container" id="services-container">
+    <div class="services-bg-orb" aria-hidden="true"></div>
+
     <div class="content-grid">
       <div class="info-side services-info-centered">
-        <span class="services-badge" data-key="services.badge">Servicios</span>
-        <h2 class="services-title" data-key="services.title">Servicios para tu negocio</h2>
-        <p class="services-description" data-key="services.description">Soluciones reales a ideas complejas</p>
+        <span class="services-badge" data-key="services.badge">{t.badge}</span>
+        <h2 class="services-title" data-key="services.title">{t.title}</h2>
+        <p class="services-description" data-key="services.description">{t.description}</p>
       </div>
-      <div class="services-list services-list-enhanced">
-        {services.map((item, idx) => (
-          <div class="service-card-glass service-card-enhanced" data-service-card>
-            <div class="service-card-header">
-              <h3 class="service-card-title" data-key={`services.items.${idx}.title`}>
-                {item.title}
-              </h3>
-            </div>
-            <p class="service-card-desc" data-key={`services.items.${idx}.desc`}>
-              {item.desc}
-            </p>
-            <div class="card-glow"></div>
+
+      <!-- Conversion KPI Strip -->
+      <div class="services-kpis" aria-label="Métricas de impacto">
+        <div class="kpi-item" data-kpi-card>
+          <div class="kpi-value">
+            <span class="kpi-prefix">+</span><span class="kpi-number" data-count="98" data-decimals="0">98</span><span class="kpi-suffix">%</span>
           </div>
-        ))}
+          <span class="kpi-label" data-key="services.kpis.0.label">{t.kpis[0].label}</span>
+        </div>
+
+        <div class="kpi-divider" aria-hidden="true"></div>
+
+        <div class="kpi-item" data-kpi-card>
+          <div class="kpi-value">
+            <span class="kpi-number" data-count="3.2" data-decimals="1">3.2</span><span class="kpi-suffix">x</span>
+          </div>
+          <span class="kpi-label" data-key="services.kpis.1.label">{t.kpis[1].label}</span>
+        </div>
+
+        <div class="kpi-divider" aria-hidden="true"></div>
+
+        <div class="kpi-item" data-kpi-card>
+          <div class="kpi-value">
+            <span class="kpi-prefix">&lt; </span><span class="kpi-number" data-count="0.8" data-decimals="1">0.8</span><span class="kpi-suffix">s</span>
+          </div>
+          <span class="kpi-label" data-key="services.kpis.2.label">{t.kpis[2].label}</span>
+        </div>
+      </div>
+
+      <!-- 3 Conversion Service Cards with Embedded Graphics -->
+      <div class="services-list-enhanced">
+        <!-- Card 1: Web Development + Performance Gauge -->
+        <article class="service-card-enhanced" data-service-card>
+          <div class="service-card-top">
+            <span class="service-tag" data-key="services.items.0.tag">{t.items[0].tag}</span>
+            <span class="service-metric-pill" data-key="services.items.0.metric">{t.items[0].metric}</span>
+          </div>
+
+          <h3 class="service-card-title" data-key="services.items.0.title">{t.items[0].title}</h3>
+          <p class="service-card-desc" data-key="services.items.0.desc">{t.items[0].desc}</p>
+
+          <div class="service-visual-box" aria-hidden="true">
+            <div class="gauge-wrapper">
+              <svg class="perf-gauge" viewBox="0 0 100 100">
+                <circle class="gauge-bg" cx="50" cy="50" r="40" />
+                <circle class="gauge-fill" cx="50" cy="50" r="40" data-gauge-circle />
+              </svg>
+              <div class="gauge-center">
+                <span class="gauge-score">99</span>
+                <span class="gauge-sub">CORE</span>
+              </div>
+            </div>
+            <div class="speed-bars">
+              <div class="speed-row">
+                <span class="speed-label" data-key="services.items.0.chart_fast">{t.items[0].chart_fast}</span>
+                <div class="speed-track"><div class="speed-fill fast" data-bar-width="92%"></div></div>
+                <span class="speed-val">0.6s</span>
+              </div>
+              <div class="speed-row">
+                <span class="speed-label muted" data-key="services.items.0.chart_avg">{t.items[0].chart_avg}</span>
+                <div class="speed-track"><div class="speed-fill slow" data-bar-width="34%"></div></div>
+                <span class="speed-val muted">3.8s</span>
+              </div>
+            </div>
+          </div>
+          <div class="card-spotlight"></div>
+        </article>
+
+        <!-- Card 2: UI/UX Design + Conversion Growth Area Chart -->
+        <article class="service-card-enhanced" data-service-card>
+          <div class="service-card-top">
+            <span class="service-tag" data-key="services.items.1.tag">{t.items[1].tag}</span>
+            <span class="service-metric-pill" data-key="services.items.1.metric">{t.items[1].metric}</span>
+          </div>
+
+          <h3 class="service-card-title" data-key="services.items.1.title">{t.items[1].title}</h3>
+          <p class="service-card-desc" data-key="services.items.1.desc">{t.items[1].desc}</p>
+
+          <div class="service-visual-box chart-column" aria-hidden="true">
+            <div class="chart-header-mini">
+              <span class="chart-caption" data-key="services.items.1.chart_label">{t.items[1].chart_label}</span>
+              <span class="chart-delta">+148%</span>
+            </div>
+            <svg class="conversion-chart" viewBox="0 0 260 90" preserveAspectRatio="none">
+              <defs>
+                <linearGradient id="convGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#9485ED" stop-opacity="0.45" />
+                  <stop offset="100%" stop-color="#9485ED" stop-opacity="0.0" />
+                </linearGradient>
+              </defs>
+              <path
+                class="chart-area"
+                d="M0,78 C40,74 65,58 100,60 C135,62 160,36 195,28 C220,22 240,12 260,8 L260,90 L0,90 Z"
+                fill="url(#convGrad)"
+              />
+              <path
+                class="chart-line"
+                data-chart-line
+                d="M0,78 C40,74 65,58 100,60 C135,62 160,36 195,28 C220,22 240,12 260,8"
+                fill="none"
+                stroke="#9485ED"
+                stroke-width="2.6"
+                stroke-linecap="round"
+              />
+              <circle class="chart-dot" cx="100" cy="60" r="3.5" />
+              <circle class="chart-dot" cx="195" cy="28" r="3.5" />
+              <circle class="chart-dot pulse" cx="256" cy="9" r="4.5" />
+            </svg>
+          </div>
+          <div class="card-spotlight"></div>
+        </article>
+
+        <!-- Card 3: Custom Systems & CMS + Operational Efficiency Bars -->
+        <article class="service-card-enhanced" data-service-card>
+          <div class="service-card-top">
+            <span class="service-tag" data-key="services.items.2.tag">{t.items[2].tag}</span>
+            <span class="service-metric-pill" data-key="services.items.2.metric">{t.items[2].metric}</span>
+          </div>
+
+          <h3 class="service-card-title" data-key="services.items.2.title">{t.items[2].title}</h3>
+          <p class="service-card-desc" data-key="services.items.2.desc">{t.items[2].desc}</p>
+
+          <div class="service-visual-box chart-column" aria-hidden="true">
+            <div class="chart-header-mini">
+              <span class="chart-caption" data-key="services.items.2.chart_label">{t.items[2].chart_label}</span>
+              <span class="chart-delta">99.9%</span>
+            </div>
+            <div class="telemetry-bars">
+              <div class="t-bar" style="--bar-h: 42%;" data-t-bar><span>M1</span></div>
+              <div class="t-bar" style="--bar-h: 56%;" data-t-bar><span>M2</span></div>
+              <div class="t-bar" style="--bar-h: 68%;" data-t-bar><span>M3</span></div>
+              <div class="t-bar" style="--bar-h: 80%;" data-t-bar><span>M4</span></div>
+              <div class="t-bar" style="--bar-h: 90%;" data-t-bar><span>M5</span></div>
+              <div class="t-bar active" style="--bar-h: 100%;" data-t-bar><span>M6</span></div>
+            </div>
+          </div>
+          <div class="card-spotlight"></div>
+        </article>
+      </div>
+
+      <!-- Conversion CTA Footer -->
+      <div class="services-cta-bar">
+        <p class="services-cta-text" data-key="services.cta.text">{t.cta.text}</p>
+        <a href="#contact-section" class="services-cta-btn">
+          <span data-key="services.cta.button">{t.cta.button}</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
       </div>
     </div>
   </div>
 </section>
 
-
 <script>
-
   import { gsap } from 'gsap';
   import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
@@ -58,54 +181,160 @@ const services = [
     const badge = document.querySelector('.services-badge');
     const title = document.querySelector('.services-title');
     const description = document.querySelector('.services-description');
-    const cards = document.querySelectorAll('[data-service-card]');
+    const kpiBar = document.querySelector('.services-kpis');
+    const cards = document.querySelectorAll<HTMLElement>('[data-service-card]');
+    const ctaBar = document.querySelector('.services-cta-bar');
 
     if (!section || !badge || !title || !description || cards.length === 0) return;
+
+    // Mouse-follow spotlight inside each card
+    cards.forEach((card) => {
+      card.addEventListener('mousemove', (e) => {
+        const rect = card.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        card.style.setProperty('--mouse-x', `${x}px`);
+        card.style.setProperty('--mouse-y', `${y}px`);
+      });
+    });
 
     const tl = gsap.timeline({
       scrollTrigger: {
         trigger: section,
-        start: 'top 80%',
-        end: 'bottom 30%',
+        start: 'top 78%',
+        end: 'bottom 25%',
         toggleActions: 'play none none reverse',
       },
     });
 
     tl.from([badge, title, description], {
       opacity: 0,
-      y: 28,
-      duration: 0.75,
-      stagger: 0.12,
+      y: 26,
+      duration: 0.65,
+      stagger: 0.1,
       ease: 'power2.out',
-    }).from(
+    });
+
+    if (kpiBar) {
+      tl.from(
+        kpiBar,
+        {
+          opacity: 0,
+          y: 24,
+          duration: 0.6,
+          ease: 'power2.out',
+        },
+        '-=0.3'
+      );
+    }
+
+    tl.from(
       cards,
       {
         opacity: 0,
-        y: 55,
-        scale: 0.95,
-        filter: 'blur(6px)',
-        duration: 0.85,
+        y: 42,
+        scale: 0.96,
+        duration: 0.75,
         stagger: 0.14,
         ease: 'power2.out',
       },
       '-=0.25'
     );
 
-    cards.forEach((card, index) => {
-      gsap.to(card, {
-        y: -12,
-        duration: 2.2,
-        repeat: -1,
-        yoyo: true,
-        ease: 'sine.inOut',
-        delay: index * 0.2,
-      });
+    if (ctaBar) {
+      tl.from(
+        ctaBar,
+        {
+          opacity: 0,
+          y: 20,
+          duration: 0.55,
+          ease: 'power2.out',
+        },
+        '-=0.3'
+      );
+    }
+
+    // Animate KPI numbers + embedded SVG charts once section enters view
+    const kpiNumbers = document.querySelectorAll<HTMLElement>('.kpi-number');
+    const gaugeCircle = document.querySelector<SVGCircleElement>('[data-gauge-circle]');
+    const chartLine = document.querySelector<SVGPathElement>('[data-chart-line]');
+    const speedBars = document.querySelectorAll<HTMLElement>('[data-bar-width]');
+    const telemetryBars = document.querySelectorAll<HTMLElement>('[data-t-bar]');
+
+    if (chartLine) {
+      const length = chartLine.getTotalLength();
+      chartLine.style.strokeDasharray = `${length}`;
+      chartLine.style.strokeDashoffset = `${length}`;
+    }
+
+    ScrollTrigger.create({
+      trigger: section,
+      start: 'top 72%',
+      once: true,
+      onEnter: () => {
+        // Count up KPIs
+        kpiNumbers.forEach((el) => {
+          const target = parseFloat(el.dataset.count || '0');
+          const decimals = parseInt(el.dataset.decimals || '0', 10);
+          const counter = { val: 0 };
+          gsap.to(counter, {
+            val: target,
+            duration: 1.5,
+            ease: 'power2.out',
+            onUpdate: () => {
+              el.textContent = counter.val.toFixed(decimals);
+            },
+          });
+        });
+
+        // Radial Gauge (circumference = 2 * pi * 40 ≈ 251.2; 99% ≈ 2.5 offset)
+        if (gaugeCircle) {
+          gsap.to(gaugeCircle, {
+            strokeDashoffset: 5,
+            duration: 1.5,
+            ease: 'power3.out',
+          });
+        }
+
+        // Speed comparison bars
+        speedBars.forEach((bar) => {
+          const targetW = bar.dataset.barWidth || '0%';
+          gsap.to(bar, {
+            width: targetW,
+            duration: 1.2,
+            ease: 'power2.out',
+            delay: 0.2,
+          });
+        });
+
+        // Conversion line draw
+        if (chartLine) {
+          gsap.to(chartLine, {
+            strokeDashoffset: 0,
+            duration: 1.6,
+            ease: 'power2.inOut',
+          });
+        }
+
+        // Telemetry bars grow
+        if (telemetryBars.length > 0) {
+          gsap.fromTo(
+            telemetryBars,
+            { scaleY: 0 },
+            {
+              scaleY: 1,
+              duration: 0.8,
+              stagger: 0.08,
+              ease: 'power2.out',
+              delay: 0.2,
+            }
+          );
+        }
+      },
     });
   }
 
   window.addEventListener('load', () => {
     setTimeout(initServices, 50);
   });
-  
 </script>
-

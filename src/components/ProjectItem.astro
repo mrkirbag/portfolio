@@ -6,12 +6,12 @@ interface Props {
     title: string;
     description: string;
     image: string;
-    technologies: string[];
+    features: string[];
     github: string;
     link: string;
 }
 
-const { id, title, description, image, technologies, github, link } = Astro.props;
+const { id, title, description, image, features, github, link } = Astro.props;
 ---
 
 <div class="project-card glass-card-project" data-project-card>
@@ -38,7 +38,9 @@ const { id, title, description, image, technologies, github, link } = Astro.prop
     
     <div class="project-info">
         <div class="tech-tags">
-            {technologies.map(tech => <span>{tech}</span>)}
+            {features.map((feature, idx) => (
+                <span data-key={`projects.items.${id}.features.${idx}`}>{feature}</span>
+            ))}
         </div>
         <h3 data-key={`projects.items.${id}.title`}>{title}</h3>
         <p class="project-description" data-key={`projects.items.${id}.description`}>{description}</p>

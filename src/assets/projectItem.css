@@ -149,7 +149,7 @@ h3 {
 /* Responsive */
 @media (max-width: 900px) {
     .project-description {
-        display: none;
+        font-size: 0.88rem;
     }
 }
 

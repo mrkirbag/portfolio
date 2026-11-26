@@ -1,0 +1,54 @@
+---
+import '@/assets/floatingActions.css';
+---
+
+<div class="floating-actions">
+    <button
+        type="button"
+        class="floating-top-btn"
+        id="floating-top-btn"
+        aria-label="Subir al inicio"
+        title="Subir al inicio"
+    >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <a
+        href="https://wa.me/584247217176?text=Hola%20Fadi%2C%20vi%20tu%20portfolio%20y%20quiero%20consultar%20por%20un%20proyecto."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="floating-wa-btn"
+        aria-label="Contactar por WhatsApp"
+        title="WhatsApp"
+    >
+        <img src="/assets/whatsapp.svg" alt="" class="floating-wa-icon" aria-hidden="true" />
+        <span class="floating-wa-label">WhatsApp</span>
+    </a>
+</div>
+
+<script>
+    function initFloatingActions() {
+        const topBtn = document.getElementById('floating-top-btn');
+        if (!topBtn) return;
+
+        const toggleVisibility = () => {
+            const threshold = window.innerHeight * 0.45;
+            if (window.scrollY > threshold) {
+                topBtn.classList.add('visible');
+            } else {
+                topBtn.classList.remove('visible');
+            }
+        };
+
+        window.addEventListener('scroll', toggleVisibility, { passive: true });
+        toggleVisibility();
+
+        topBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    }
+
+    window.addEventListener('DOMContentLoaded', initFloatingActions);
+</script>

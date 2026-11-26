@@ -1,28 +1,73 @@
 {
+    "nav": {
+        "about": "About",
+        "services": "Services",
+        "clients": "Clients",
+        "projects": "Projects",
+        "contact": "Contact"
+    },
     "about": {
-        "badge": "Full-Stack Developer",
+        "badge": "Custom Digital Solutions",
         "name": "FADI KIRBAG",
-        "subtitle": "Computer Engineer",
-        "description": "Specialized in creating immersive digital experiences where technical design meets interactivity. I transform complex ideas into real interfaces and solutions.",
-        "expertise": "Expertise"
+        "subtitle": "Computer Engineer · Websites & Systems That Sell",
+        "description": "I help businesses and brands grow online with fast websites, engaging design, and custom systems that automate your operations and turn visitors into real clients.",
+        "expertise": "Why Work With Me",
+        "commitment": "Commitment & dedication to your project",
+        "pillars": {
+            "fast": {
+                "title": "Fast Delivery & Direct Communication",
+                "desc": "Your project moves forward clearly, with no tech jargon or runaround."
+            },
+            "custom": {
+                "title": "100% Tailored to Your Brand",
+                "desc": "No generic templates: a unique website that sets you apart from competitors."
+            },
+            "convert": {
+                "title": "Built to Attract Clients",
+                "desc": "Clear structure so visitors understand your offer and contact you effortlessly."
+            },
+            "support": {
+                "title": "Ongoing Support & Scalability",
+                "desc": "Secure websites that look great on every phone and grow alongside your business."
+            }
+        }
     },
 
     "services": {
         "badge": "Services",
-        "title": "Services for your business",
-        "description": "Real solutions to complex ideas",
+        "title": "SERVICES THAT CONVERT",
+        "description": "Web engineering and strategic design focused on speed, search visibility, and measurable business growth.",
+        "kpis": [
+            { "label": "Higher Google ranking" },
+            { "label": "More clients & inquiries" },
+            { "label": "Your site opens instantly" }
+        ],
+        "cta": {
+            "text": "Ready to take your business to the next digital level?",
+            "button": "Request a proposal"
+        },
         "items": [
             {
-                "title": "Web Development",
-                "desc": "Creation of modern, responsive, SEO-optimized websites using technologies such as React and Astro."
+                "tag": "Performance & SEO",
+                "metric": "+42% retention",
+                "title": "High-Impact Web Development",
+                "desc": "Blazing-fast websites built with Astro and React, SEO-ready to rank on Google and turn visitors into customers.",
+                "chart_fast": "Your site",
+                "chart_avg": "Average"
             },
             {
-                "title": "UI/UX Design",
-                "desc": "Design of attractive interfaces and intuitive user experiences."
+                "tag": "Strategic UX",
+                "metric": "Up to 3.2x leads",
+                "title": "Conversion-First UI/UX",
+                "desc": "Modern interfaces with clear visual hierarchy and user flows engineered to maximize leads and sales.",
+                "chart_label": "Conversion growth"
             },
             {
-                "title": "Content Management Systems",
-                "desc": "Implementation of custom panels to facilitate content management and improve scalability."
+                "tag": "Scalability",
+                "metric": "100% control",
+                "title": "Custom Systems & CMS",
+                "desc": "Tailored admin dashboards, automations, and WhatsApp, payment, or cloud integrations to run smoothly.",
+                "chart_label": "Uptime & efficiency"
             }
         ]
     },
@@ -33,43 +78,57 @@
         "view_live": "Demo",
         "items": {
             "deportesjr": {
-                "title": "Deportes Jr",
-                "description": "Sports betting platform with digital wallets, real-time WebSocket updates, and a responsive React interface for live odds and user transactions."
+                "title": "Winning Bets Sport",
+                "features": ["Digital Wallets", "Live Odds", "Multi-User Panel"],
+                "description": "The client needed to manage bets and balances without delays or manual errors. A real-time platform with digital wallets and instant odds updates was built."
             },
             "camintachira": {
-                "title": "Camintachira",
-                "description": "Institutional website with a custom CMS, AWS S3 media storage, and a modern Astro + React frontend for content management and brand presentation."
+                "title": "CAMIN Táchira",
+                "features": ["Content Manager", "Cloud Media", "Institutional SEO"],
+                "description": "The institution relied on third parties to update content and lacked online visibility. A self-managed institutional website with fast media delivery and strong Google presence was launched."
             },
             "cinemagamer": {
                 "title": "Cinema Gamer",
-                "description": "E-commerce for video games with a custom CMS, modern UI/UX, and a responsive React interface with clear product presentation."
+                "features": ["Self-Managed Catalog", "Product Showcase", "Conversion UI"],
+                "description": "Their growing catalog was hard to present clearly and attractively. A modern storefront with a custom admin panel was built to organize products and drive sales."
             },
-            "deliciouscomandas": {
-                "title": "Delicious Comandas",
-                "description": "Admin dashboard for restaurant orders and inventory, built with React and TanStack, featuring WhatsApp sales integration."
+            "tkenossc": {
+                "title": "Tkenos SC",
+                "features": ["Restaurant System", "Digital Catalog", "Order Management"],
+                "description": "The restaurant struggled with messy orders and slow menu sharing over chat. A digital catalog connected to a restaurant management system was built to streamline orders and service."
             },
-            "sistema-medico": {
-                "title": "Medical System for Dr. Valentina Benavides",
-                "description": "Multi-site and multi-user management system for patients, procedures, and appointments, featuring photographic control stored in R2, authentication, and SQLite database."
+            "confiservicio": {
+                "title": "Confiservicio",
+                "features": ["Multi-Currency Store", "Sales Analytics", "Inventory Control"],
+                "description": "They needed to sell across multiple currencies and track numbers without manual spreadsheets. A virtual store with multi-currency pricing, live sales analytics, and full management was delivered."
             },
             "joselinaremax": {
                 "title": "Joselina Parra RE/MAX",
-                "description": "Real estate landing page with GSAP animations, SEO optimization, and a polished Astro frontend focused on professional brand presentation."
+                "features": ["Lead Capture", "Google Ranking", "Smooth Animations"],
+                "description": "She needed to elevate her real estate personal brand and attract more sellers and investors. A high-impact landing page optimized for Google and lead generation was created."
             }
         }
     },
 
     "contact": {
-        "badge": "Contact",
+        "badge": "Direct Contact",
         "title": "LET'S WORK TOGETHER",
-        "description": "Have a project in mind or just want to say hi? My inbox is always open.",
+        "description": "No long forms or waiting. Pick what you need and message me directly in one click.",
         "email": "Email",
+        "copy": "Copy",
         "location": "Location",
-        "form": {
-            "name": "Name",
-            "email": "Email Address",
-            "message": "Message",
-            "send": "Send Message"
+        "hub": {
+            "question": "What do you have in mind?",
+            "hint": "Select an option to start chatting with a ready-made message:",
+            "topics": {
+                "web": "Website",
+                "store": "Online Store",
+                "system": "Custom System",
+                "redesign": "Upgrade My Site"
+            },
+            "whatsapp_cta": "Chat on WhatsApp",
+            "response_time": "Direct attention · Fast reply",
+            "email_cta": "Send Email"
         }
     },
 
@@ -85,5 +144,11 @@
         "title": "PAGE NOT FOUND",
         "description": "The link you visited does not exist.",
         "btn": "BACK TO HOME"
+    },
+
+    "clients": {
+        "badge": "Clients",
+        "title": "TRUSTED BY BRANDS",
+        "description": "Companies and projects I have collaborated with"
     }
 }

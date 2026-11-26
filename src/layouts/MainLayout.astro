@@ -1,6 +1,7 @@
 ---
 import BgFog from '@/components/BgFog.astro';
 import LanguageToggle from '@/components/LanguageToggle.astro';
+import FloatingActions from '@/components/FloatingActions.astro';
 
 interface Props {
 	title?: string;
@@ -43,6 +44,7 @@ const canonicalURL = new URL(Astro.url.pathname, 'https://fadikirbag.dev');
     <body>
         <BgFog />
         <LanguageToggle />
+        <FloatingActions />
         <main>
             <slot />
         </main>

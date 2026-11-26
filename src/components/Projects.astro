@@ -11,6 +11,7 @@ const localizedProjects = projectsData.map((project) => ({
     ...project,
     title: items[project.id as keyof typeof items].title,
     description: items[project.id as keyof typeof items].description,
+    features: items[project.id as keyof typeof items].features,
 }));
 ---
 
@@ -23,7 +24,7 @@ const localizedProjects = projectsData.map((project) => ({
                 <ProjectItem 
                     id={project.id}
                     image={project.image}
-                    technologies={project.technologies}
+                    features={project.features}
                     github={project.github}
                     link={project.link}
                     title={project.title}

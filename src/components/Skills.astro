@@ -1,27 +1,82 @@
 ---
 import '@/assets/skills.css';
+import es from '@/i18n/es.json';
 
-const skills = [
-    { name: "JavaScript / TypeScript", percentage: 95 },
-    { name: "React JS", percentage: 85 },
-    { name: "Astro Framework", percentage: 95 },
-    { name: "Node JS / SQL / Auth", percentage: 85 },
-    { name: "UI/UX Design / CSS / Tailwind", percentage: 95 },
+const t = es.about;
+
+const pillars = [
+  {
+    key: 'fast',
+    title: t.pillars.fast.title,
+    desc: t.pillars.fast.desc,
+    icon: 'bolt',
+  },
+  {
+    key: 'custom',
+    title: t.pillars.custom.title,
+    desc: t.pillars.custom.desc,
+    icon: 'spark',
+  },
+  {
+    key: 'convert',
+    title: t.pillars.convert.title,
+    desc: t.pillars.convert.desc,
+    icon: 'target',
+  },
+  {
+    key: 'support',
+    title: t.pillars.support.title,
+    desc: t.pillars.support.desc,
+    icon: 'shield',
+  },
 ];
 ---
 
 <div class="skills-side">
-    <h3 class="skills-title" data-key="about.expertise">Habilidades</h3>
-    <div class="skills-container">
-        {skills.map((skill) => (
-            <div class="skill-item">
-                <div class="skill-info">
-                    <span>{skill.name}</span>
-                </div>
-                <div class="progress-bar">
-                    <div class="progress" data-width={`${skill.percentage}%`}></div>
-                </div>
-            </div>
-        ))}
+  <h3 class="skills-title" data-key="about.expertise">{t.expertise}</h3>
+  <div class="pillars-grid">
+    {pillars.map((item) => (
+      <div class="pillar-card">
+        <div class="pillar-icon" aria-hidden="true">
+          {item.icon === 'bolt' && (
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+            </svg>
+          )}
+          {item.icon === 'spark' && (
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3z" />
+            </svg>
+          )}
+          {item.icon === 'target' && (
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9" />
+              <circle cx="12" cy="12" r="5" />
+              <circle cx="12" cy="12" r="1.5" />
+            </svg>
+          )}
+          {item.icon === 'shield' && (
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              <polyline points="9 12 11 14 15 10" />
+            </svg>
+          )}
+        </div>
+        <div class="pillar-content">
+          <h4 class="pillar-title" data-key={`about.pillars.${item.key}.title`}>{item.title}</h4>
+          <p class="pillar-desc" data-key={`about.pillars.${item.key}.desc`}>{item.desc}</p>
+        </div>
+      </div>
+    ))}
+  </div>
+
+  <div class="commitment-bar-box">
+    <div class="skill-info">
+      <span data-key="about.commitment">{t.commitment}</span>
+      <span class="skill-percent">100%</span>
     </div>
+    <div class="progress-bar">
+      <div class="progress" data-width="100%"></div>
+    </div>
+  </div>
 </div>

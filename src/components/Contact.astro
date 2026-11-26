@@ -1,127 +1,280 @@
 ---
-import '@/assets/contact.css';
+import "@/assets/contact.css";
+import es from "@/i18n/es.json";
+
+const t = es.contact;
 ---
 
 <section id="contact-section">
     <div id="contact-container">
         <div class="contact-grid">
             <div class="contact-info">
-                <span class="contact-badge" data-key="contact.badge">Contacto</span>
-                <h2 data-key="contact.title">TRABAJEMOS JUNTOS</h2>
-                <p class="contact-description" data-key="contact.description">
-                    ¿Tienes un proyecto en mente o simplemente quieres saludar? Mi buzón siempre está abierto.
-                </p>
+                <span class="contact-badge" data-key="contact.badge">
+                    {t.badge}
+                </span>
+                <h2 data-key="contact.title">{t.title}</h2>
+
                 <div class="contact-details">
                     <div class="detail-item">
-                        <span class="contact-label" data-key="contact.email">Correo Electrónico</span>
-                        <a href="mailto:fadikirbag5@gmail.com" class="value">fadikirbag5@gmail.com</a>
+                        <span class="contact-label" data-key="contact.email">
+                            {t.email}
+                        </span>
+                        <div class="email-copy-row">
+                            <a
+                                href="mailto:fadikirbag5@gmail.com"
+                                class="value"
+                            >
+                                fadikirbag5@gmail.com
+                            </a>
+                            <button
+                                type="button"
+                                class="copy-email-btn"
+                                id="copy-email-btn"
+                                data-email="fadikirbag5@gmail.com"
+                                aria-label="Copiar correo"
+                            >
+                                <span data-key="contact.copy">{t.copy}</span>
+                            </button>
+                        </div>
                     </div>
                     <div class="detail-item">
-                        <span class="label" data-key="contact.location">Ubicación</span>
+                        <span class="label" data-key="contact.location">
+                            {t.location}
+                        </span>
                         <span class="value">San Cristóbal, Venezuela</span>
                     </div>
                 </div>
             </div>
 
-            <form 
-                class="contact-form" 
-                id="contact-form" 
-                action="https://formspree.io/f/mojnlywv" 
-                method="POST"
-            >
-                <div class="input-group">
-                    <label for="name" data-key="contact.form.name">Nombre</label>
-                    <input type="text" id="name" name="name" required aria-label="nombre del remitente" />
-                </div>
-                <div class="input-group">
-                    <label for="email" data-key="contact.form.email">Email</label>
-                    <input type="email" id="email" name="_replyto" required aria-label="correo electrónico del remitente" />
-                </div>
-                <div class="input-group">
-                    <label for="message" data-key="contact.form.message">Mensaje</label>
-                    <textarea id="message" name="message" rows="4" required aria-label="mensaje del remitente"></textarea>
+            <div class="contact-hub">
+                <div class="hub-header">
+                    <span class="hub-step" data-key="contact.hub.question">
+                        {t.hub.question}
+                    </span>
+                    <span class="hub-hint" data-key="contact.hub.hint">
+                        {t.hub.hint}
+                    </span>
                 </div>
 
-                <button type="submit" class="submit-btn" id="submit-btn">
-                    <span class="btn-text" data-key="contact.form.send">Enviar Mensaje</span>
-                    <div class="btn-glow"></div>
-                </button>
-                <div id="form-status" class="form-status" style="display: none;"></div>
-            </form>
+                <div
+                    class="topic-chips"
+                    role="radiogroup"
+                    aria-label="Tipo de proyecto"
+                >
+                    <button
+                        type="button"
+                        class="topic-chip active"
+                        data-topic="web"
+                        data-key="contact.hub.topics.web"
+                    >
+                        {t.hub.topics.web}
+                    </button>
+                    <button
+                        type="button"
+                        class="topic-chip"
+                        data-topic="store"
+                        data-key="contact.hub.topics.store"
+                    >
+                        {t.hub.topics.store}
+                    </button>
+                    <button
+                        type="button"
+                        class="topic-chip"
+                        data-topic="system"
+                        data-key="contact.hub.topics.system"
+                    >
+                        {t.hub.topics.system}
+                    </button>
+                    <button
+                        type="button"
+                        class="topic-chip"
+                        data-topic="redesign"
+                        data-key="contact.hub.topics.redesign"
+                    >
+                        {t.hub.topics.redesign}
+                    </button>
+                </div>
+
+                <a
+                    href="https://wa.me/584247217176?text=Hola%20Fadi%2C%20vi%20tu%20portfolio%20y%20me%20interesa%20cotizar%20una%20P%C3%A1gina%20Web%20para%20mi%20negocio."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="whatsapp-cta-btn"
+                    id="whatsapp-cta-btn"
+                >
+                    <img
+                        src="/assets/whatsapp.svg"
+                        alt=""
+                        class="wa-icon"
+                        aria-hidden="true"
+                    />
+                    <span
+                        class="wa-btn-text"
+                        data-key="contact.hub.whatsapp_cta"
+                    >
+                        {t.hub.whatsapp_cta}
+                    </span>
+                    <svg
+                        class="wa-arrow"
+                        width="18"
+                        height="18"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2.2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                    >
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                </a>
+
+                <div class="hub-status">
+                    <span class="status-dot" aria-hidden="true"></span>
+                    <span data-key="contact.hub.response_time">
+                        {t.hub.response_time}
+                    </span>
+                </div>
+
+                <div class="hub-divider" aria-hidden="true"></div>
+
+                <div class="secondary-channels">
+                    <a
+                        href="mailto:fadikirbag5@gmail.com?subject=Consulta%20de%20proyecto"
+                        class="channel-btn"
+                        id="email-cta-btn"
+                    >
+                        <span data-key="contact.hub.email_cta">
+                            {t.hub.email_cta}
+                        </span>
+                    </a>
+                    <a
+                        href="https://www.linkedin.com/in/fadikirbagdev/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="channel-btn"
+                    >
+                        <span>LinkedIn</span>
+                    </a>
+                    <a
+                        href="https://www.instagram.com/fadikirbagdev/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="channel-btn"
+                    >
+                        <span>Instagram</span>
+                    </a>
+                </div>
+            </div>
         </div>
     </div>
 </section>
 
 <script>
-    import { gsap } from 'gsap';
-    import { ScrollTrigger } from 'gsap/ScrollTrigger';
+    import { gsap } from "gsap";
+    import { ScrollTrigger } from "gsap/ScrollTrigger";
 
     gsap.registerPlugin(ScrollTrigger);
 
     function initContact() {
-        const container = document.querySelector('#contact-container') as HTMLElement;
-        const form = document.getElementById('contact-form') as HTMLFormElement;
-        const btn = document.getElementById('submit-btn') as HTMLButtonElement;
-        const btnText = btn?.querySelector('.btn-text') as HTMLElement;
-        const status = document.getElementById('form-status') as HTMLElement;
+        const container = document.querySelector(
+            "#contact-container",
+        ) as HTMLElement;
+        const chips =
+            document.querySelectorAll<HTMLButtonElement>(".topic-chip");
+        const waBtn = document.getElementById(
+            "whatsapp-cta-btn",
+        ) as HTMLAnchorElement | null;
+        const emailBtn = document.getElementById(
+            "email-cta-btn",
+        ) as HTMLAnchorElement | null;
+        const copyBtn = document.getElementById(
+            "copy-email-btn",
+        ) as HTMLButtonElement | null;
 
-        if (!container || !form) return;
+        if (!container) return;
 
-        gsap.fromTo(container, { opacity: 0 }, {
-            opacity: 1,
-            scrollTrigger: { 
-                trigger: "#contact-section", 
-                start: "top 80%", 
-                end: "top 60%", 
-                scrub: true 
+        gsap.fromTo(
+            container,
+            { opacity: 0 },
+            {
+                opacity: 1,
+                scrollTrigger: {
+                    trigger: "#contact-section",
+                    start: "top 80%",
+                    end: "top 60%",
+                    scrub: true,
+                },
+            },
+        );
+
+        let selectedTopic = "web";
+
+        function updateLinks() {
+            const lang = localStorage.getItem("pref-lang") || "es";
+            const activeChip = document.querySelector<HTMLButtonElement>(
+                `.topic-chip[data-topic="${selectedTopic}"]`,
+            );
+            const topicLabel = activeChip?.innerText.trim() || "Página Web";
+
+            const waText =
+                lang === "en"
+                    ? `Hi Fadi, I saw your portfolio and I'd like a quote for: ${topicLabel}.`
+                    : `Hola Fadi, vi tu portfolio y me interesa cotizar: ${topicLabel} para mi negocio.`;
+
+            const mailSubject =
+                lang === "en"
+                    ? `Project inquiry: ${topicLabel}`
+                    : `Consulta de proyecto: ${topicLabel}`;
+
+            if (waBtn) {
+                waBtn.href = `https://wa.me/584247217176?text=${encodeURIComponent(waText)}`;
             }
+            if (emailBtn) {
+                emailBtn.href = `mailto:fadikirbag5@gmail.com?subject=${encodeURIComponent(mailSubject)}`;
+            }
+        }
+
+        chips.forEach((chip) => {
+            chip.addEventListener("click", () => {
+                chips.forEach((c) => c.classList.remove("active"));
+                chip.classList.add("active");
+                selectedTopic = chip.dataset.topic || "web";
+                updateLinks();
+            });
         });
 
-        form.addEventListener('submit', async (e) => {
-            e.preventDefault();
-            btn.disabled = true;
-            btnText.innerText = "...";
-            
-            const formData = new FormData(form);
+        window.addEventListener("languageChanged", () => {
+            setTimeout(updateLinks, 350);
+        });
 
-            try {
-                const response = await fetch(form.action, {
-                    method: 'POST',
-                    body: formData,
-                    headers: { 'Accept': 'application/json' }
-                });
-
-                if (response.ok) {
-                    status.style.display = 'block';
-                    status.innerText = "¡Enviado con éxito!";
-                    status.className = "form-status success";
-                    form.reset();
-                    gsap.fromTo(status, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.4 });
-                } else {
-                    throw new Error();
+        if (copyBtn) {
+            copyBtn.addEventListener("click", async () => {
+                const email = copyBtn.dataset.email || "fadikirbag5@gmail.com";
+                const labelSpan = copyBtn.querySelector("span");
+                const lang = localStorage.getItem("pref-lang") || "es";
+                try {
+                    await navigator.clipboard.writeText(email);
+                    if (labelSpan) {
+                        labelSpan.textContent =
+                            lang === "en" ? "Copied!" : "¡Copiado!";
+                    }
+                    copyBtn.classList.add("copied");
+                    setTimeout(() => {
+                        copyBtn.classList.remove("copied");
+                        if (labelSpan) {
+                            labelSpan.textContent =
+                                lang === "en" ? "Copy" : "Copiar";
+                        }
+                    }, 1800);
+                } catch {
+                    // Fallback if clipboard is unavailable
                 }
-            } catch {
-                status.innerText = "Error al enviar";
-                status.className = "form-status error"; 
-                gsap.to(btn, { x: 5, repeat: 3, yoyo: true, duration: 0.1 });
-            } finally {
-                btn.disabled = false;
-                btnText.innerText = "Enviar Mensaje";
-                
-                // Limpieza suave
-                setTimeout(() => {
-                        gsap.to(status, { 
-                            opacity: 0, 
-                            y: -10, 
-                            duration: 0.8,
-                            onComplete: () => {
-                                status.style.display = 'none'; 
-                            }
-                        });
-                }, 2000);
-            }
-        });
+            });
+        }
     }
 
-    window.addEventListener('load', initContact);
+    window.addEventListener("load", initContact);
 </script>

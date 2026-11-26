@@ -1,0 +1,106 @@
+---
+import '@/assets/clients.css';
+
+const clients = [
+  { name: 'A Comer', logo: '/clientes/acomer.webp' },
+  { name: 'AG', logo: '/clientes/ag.jpeg' },
+  { name: 'Bambú', logo: '/clientes/bambu.png' },
+  { name: 'CAMIN Táchira', logo: '/clientes/camin.webp' },
+  { name: 'Cinema Gamer', logo: '/clientes/cinema.webp' },
+  { name: 'Confiservicio', logo: '/clientes/confiservicio.PNG' },
+  { name: 'Delicious Burgers', logo: '/clientes/db.webp' },
+  { name: 'Douglas', logo: '/clientes/douglas.webp' },
+  { name: 'Hípico', logo: '/clientes/hipico.webp' },
+  { name: 'RE/MAX', logo: '/clientes/logo-remax.webp' },
+  { name: 'Spa Bella', logo: '/clientes/spabella.png' },
+  { name: 'Tkenos', logo: '/clientes/tkenos.png' },
+];
+---
+
+<section id="clients-section">
+  <div class="clients-container" id="clients-container">
+    <div class="clients-header">
+      <span class="clients-badge" data-key="clients.badge">Clientes</span>
+      <h2 class="clients-title" data-key="clients.title">MARCAS QUE CONFÍAN</h2>
+      <p class="clients-description" data-key="clients.description">
+        Empresas y proyectos con los que he colaborado
+      </p>
+    </div>
+
+    <div class="clients-marquee" aria-label="Logos de clientes">
+      <div class="clients-track">
+        <div class="clients-group">
+          {clients.map((client) => (
+            <div class="client-logo-card" title={client.name}>
+              <img
+                src={client.logo}
+                alt={client.name}
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+          ))}
+        </div>
+        <div class="clients-group" aria-hidden="true">
+          {clients.map((client) => (
+            <div class="client-logo-card" title={client.name}>
+              <img
+                src={client.logo}
+                alt=""
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  import { gsap } from 'gsap';
+  import { ScrollTrigger } from 'gsap/ScrollTrigger';
+
+  gsap.registerPlugin(ScrollTrigger);
+
+  function initClients() {
+    const section = document.querySelector('#clients-section');
+    const badge = document.querySelector('.clients-badge');
+    const title = document.querySelector('.clients-title');
+    const description = document.querySelector('.clients-description');
+    const marquee = document.querySelector('.clients-marquee');
+
+    if (!section || !badge || !title || !description || !marquee) return;
+
+    const tl = gsap.timeline({
+      scrollTrigger: {
+        trigger: section,
+        start: 'top 82%',
+        end: 'bottom 30%',
+        toggleActions: 'play none none reverse',
+      },
+    });
+
+    tl.from([badge, title, description], {
+      opacity: 0,
+      y: 26,
+      duration: 0.7,
+      stagger: 0.12,
+      ease: 'power2.out',
+    }).from(
+      marquee,
+      {
+        opacity: 0,
+        y: 30,
+        duration: 0.75,
+        ease: 'power2.out',
+      },
+      '-=0.3'
+    );
+  }
+
+  window.addEventListener('load', () => {
+    setTimeout(initClients, 50);
+  });
+</script>

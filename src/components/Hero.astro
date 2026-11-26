@@ -5,6 +5,14 @@ import "@/assets/hero.css";
 ---
 
 <div class="main-hero">
+    <nav class="hero-nav" aria-label="Navegación principal">
+        <a href="#about-section" class="hero-nav-link" data-key="nav.about">Sobre mí</a>
+        <a href="#services-section" class="hero-nav-link" data-key="nav.services">Servicios</a>
+        <a href="#clients-section" class="hero-nav-link" data-key="nav.clients">Clientes</a>
+        <a href="#projects-section" class="hero-nav-link" data-key="nav.projects">Proyectos</a>
+        <a href="#contact-section" class="hero-nav-link hero-nav-cta" data-key="nav.contact">Contacto</a>
+    </nav>
+
     <div class="fixed-wrapper" id="hero-fixed-content">
         <div class="logo-center">
             <img src="/assets/logo.svg" alt="Logo" width="300" height="128" id="mainhero-logo" />
@@ -48,6 +56,18 @@ import "@/assets/hero.css";
                 end: "bottom 40%",    
                 scrub: true,          
             }
+        });
+
+        document.querySelectorAll<HTMLAnchorElement>('.hero-nav-link').forEach((link) => {
+            link.addEventListener('click', (e) => {
+                const href = link.getAttribute('href');
+                if (!href || !href.startsWith('#')) return;
+                const target = document.querySelector(href);
+                if (target) {
+                    e.preventDefault();
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
         });
     });
 </script>
